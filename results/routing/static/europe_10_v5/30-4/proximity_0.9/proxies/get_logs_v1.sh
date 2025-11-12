@@ -1,0 +1,42 @@
+cities=(
+  "palermo"
+    "stpetersburg"
+      "antwerp"
+        "lisbon"
+	  "westpoort"
+	    "vladivostok"
+	      "groningen"
+	        "dusseldorf"
+		  "copenhagen"
+		    "prague"
+		      "newcastle"
+		        "munich"
+			  "nis"
+			    "istanbul"
+			      "maidstone"
+			        "stockholm"
+				  "roubaix"
+				    "ljubljana"
+				      "basel"
+				        "pristina"
+					  "gothenburg"
+					    "belfast"
+					      "venice"
+					        "kiev"
+						  "bratislava"
+						    "madrid"
+						      "tallinn"
+						        "thehague"
+							  "milan"
+							    "rotterdam"
+						    )
+
+# Loop through each city and run the command
+for city in "${cities[@]}"; do
+	proxy_name="qedgeproxy-$city"
+	log_file="/home/iotlab/cilic/pilotnet-client/proxies/$proxy_name.log"
+      
+	echo "Fetching log for $proxy_name..."
+	kubectl -n simulator exec "$proxy_name" -- cat latency_log.csv > "$log_file"
+done
+echo "All logs fetched."

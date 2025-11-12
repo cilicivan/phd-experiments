@@ -1,0 +1,58 @@
+nodes:
+  - id: palermo
+  - id: stpetersburg
+  - id: antwerp
+  - id: lisbon
+  - id: westpoort
+  - id: vladivostok
+  - id: groningen
+  - id: dusseldorf
+  - id: copenhagen
+  - id: prague
+  - id: newcastle
+  - id: munich
+  - id: nis
+  - id: istanbul
+  - id: maidstone
+  - id: stockholm
+  - id: roubaix
+  - id: ljubljana
+  - id: basel
+  - id: pristina
+  - id: gothenburg
+  - id: belfast
+  - id: venice
+  - id: kiev
+  - id: bratislava
+  - id: madrid
+  - id: tallinn
+  - id: thehague
+  - id: milan
+  - id: rotterdam
+
+services:
+  - name: iot-service
+    maxLatency: 80
+    containerImage: cilicivan96/pilotnet-server:quant-0.3
+    containerPort: 5000
+    instances:
+      - id: i1
+        hostNode: stpetersburg
+      - id: i2
+        hostNode: vladivostok
+      - id: i3
+        hostNode: lisbon
+      - id: i4
+        hostNode: palermo
+      - id: i5
+        hostNode: pristina
+      - id: i6
+        hostNode: roubaix
+      - id: i7
+        hostNode: kiev
+      - id: i8
+        hostNode: venice
+      - id: i9
+        hostNode: newcastle
+      - id: i10
+        hostNode: istanbul

@@ -1,0 +1,84 @@
+2025/11/04 20:24:52 Error: network Error : dial tcp 10.42.6.23:1883: connect: connection refused
+2025/11/04 20:25:02 Successfully connected to the broker
+2025/11/04 20:25:02 Client connected
+2025/11/04 20:25:02 Starting proxy at port 9090
+2025/11/04 20:25:15 Latencies refreshed
+2025/11/04 20:25:15 Node istanbul: Latencies: map[antwerp:63 basel:58 belfast:93 bratislava:60 copenhagen:69 dusseldorf:54 gothenburg:87 groningen:65 kiev:117 lisbon:104 ljubljana:70 madrid:86 maidstone:62 milan:60 munich:51 newcastle:68 nis:82 palermo:53 prague:52 pristina:81 rotterdam:83 roubaix:157 stockholm:101 stpetersburg:114 tallinn:109 thehague:75 venice:141 vladivostok:195 westpoort:97]
+2025/11/04 20:25:24 Latencies refreshed
+2025/11/04 20:25:24 Node istanbul: Latencies: map[antwerp:50 basel:49 belfast:95 bratislava:46 copenhagen:60 dusseldorf:47 gothenburg:77 groningen:54 kiev:67 lisbon:92 ljubljana:59 madrid:72 maidstone:52 milan:52 munich:45 newcastle:60 nis:69 palermo:41 prague:37 pristina:79 rotterdam:62 roubaix:110 stockholm:64 stpetersburg:70 tallinn:68 thehague:53 venice:102 vladivostok:187 westpoort:52]
+2025/11/04 20:25:34 Latencies refreshed
+2025/11/04 20:25:34 Node istanbul: Latencies: map[antwerp:50 basel:49 belfast:81 bratislava:45 copenhagen:61 dusseldorf:46 gothenburg:77 groningen:54 kiev:67 lisbon:93 ljubljana:59 madrid:73 maidstone:54 milan:53 munich:45 newcastle:61 nis:70 palermo:42 prague:39 pristina:74 rotterdam:63 roubaix:112 stockholm:66 stpetersburg:70 tallinn:69 thehague:53 venice:103 vladivostok:186 westpoort:53]
+2025/11/04 20:25:44 Latencies refreshed
+2025/11/04 20:25:44 Node istanbul: Latencies: map[antwerp:50 basel:50 belfast:82 bratislava:46 copenhagen:62 dusseldorf:47 gothenburg:77 groningen:53 kiev:68 lisbon:93 ljubljana:60 madrid:72 maidstone:54 milan:53 munich:45 newcastle:62 nis:71 palermo:43 prague:39 pristina:73 rotterdam:62 roubaix:112 stockholm:65 stpetersburg:70 tallinn:68 thehague:53 venice:103 vladivostok:187 westpoort:52]
+2025/11/04 20:25:54 Latencies refreshed
+2025/11/04 20:25:54 Node istanbul: Latencies: map[antwerp:50 basel:48 belfast:83 bratislava:46 copenhagen:61 dusseldorf:47 gothenburg:77 groningen:54 kiev:67 lisbon:92 ljubljana:60 madrid:73 maidstone:53 milan:54 munich:45 newcastle:61 nis:71 palermo:43 prague:37 pristina:74 rotterdam:62 roubaix:111 stockholm:65 stpetersburg:71 tallinn:69 thehague:52 venice:102 vladivostok:187 westpoort:52]
+2025/11/04 20:26:04 Services:
+	iot-service -> 80 (max latency)
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+		i1 -> 10.42.15.186:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.166:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.197:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.195:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.141:5000 (url) | palermo (node)
+		i5 -> 10.42.4.129:5000 (url) | pristina (node)
+		i6 -> 10.42.9.95:5000 (url) | roubaix (node)
+		i7 -> 10.42.2.166:5000 (url) | kiev (node)
+		i8 -> 10.42.10.107:5000 (url) | venice (node)
+		i9 -> 10.42.11.90:5000 (url) | newcastle (node)
+
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/11/04 20:26:04 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.186:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.166:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.197:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.195:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.141:5000 (url) | palermo (node)
+		i5 -> 10.42.4.129:5000 (url) | pristina (node)
+		i6 -> 10.42.9.95:5000 (url) | roubaix (node)
+		i7 -> 10.42.2.166:5000 (url) | kiev (node)
+		i8 -> 10.42.10.107:5000 (url) | venice (node)
+		i9 -> 10.42.11.90:5000 (url) | newcastle (node)
+
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/11/04 20:26:04 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.186:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.166:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.197:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.195:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.141:5000 (url) | palermo (node)
+		i5 -> 10.42.4.129:5000 (url) | pristina (node)
+		i6 -> 10.42.9.95:5000 (url) | roubaix (node)
+		i7 -> 10.42.2.166:5000 (url) | kiev (node)
+		i8 -> 10.42.10.107:5000 (url) | venice (node)
+		i9 -> 10.42.11.90:5000 (url) | newcastle (node)
+
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/11/04 20:26:08 Request to i9 timed out

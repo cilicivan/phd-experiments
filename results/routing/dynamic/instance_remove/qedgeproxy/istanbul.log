@@ -1,0 +1,461 @@
+2025/10/28 22:35:23 Error: network Error : dial tcp 10.42.6.23:1883: connect: connection refused
+2025/10/28 22:35:33 Successfully connected to the broker
+2025/10/28 22:35:33 Client connected
+2025/10/28 22:35:33 Starting proxy at port 9090
+2025/10/28 22:35:44 Latencies refreshed
+2025/10/28 22:35:44 Node istanbul: Latencies: map[antwerp:13 basel:18 belfast:10 bratislava:22 copenhagen:15 dusseldorf:14 gothenburg:12 groningen:12 kiev:10 lisbon:9 ljubljana:12 madrid:9 maidstone:10 milan:10 munich:11 newcastle:14 nis:9 palermo:9 prague:9 pristina:9 rotterdam:9 roubaix:10 stockholm:10 stpetersburg:10 tallinn:9 thehague:9 venice:9 vladivostok:9 westpoort:11]
+2025/10/28 22:35:56 Latencies refreshed
+2025/10/28 22:35:56 Node istanbul: Latencies: map[antwerp:58 basel:59 belfast:93 bratislava:59 copenhagen:74 dusseldorf:61 gothenburg:90 groningen:59 kiev:80 lisbon:107 ljubljana:77 madrid:77 maidstone:59 milan:58 munich:51 newcastle:68 nis:76 palermo:51 prague:49 pristina:84 rotterdam:74 roubaix:126 stockholm:81 stpetersburg:87 tallinn:84 thehague:63 venice:119 vladivostok:202 westpoort:69]
+2025/10/28 22:36:05 Latencies refreshed
+2025/10/28 22:36:05 Node istanbul: Latencies: map[antwerp:49 basel:49 belfast:83 bratislava:45 copenhagen:61 dusseldorf:47 gothenburg:76 groningen:54 kiev:68 lisbon:92 ljubljana:60 madrid:73 maidstone:54 milan:54 munich:44 newcastle:61 nis:70 palermo:42 prague:37 pristina:73 rotterdam:78 roubaix:111 stockholm:65 stpetersburg:70 tallinn:69 thehague:52 venice:103 vladivostok:187 westpoort:52]
+2025/10/28 22:36:15 Latencies refreshed
+2025/10/28 22:36:15 Node istanbul: Latencies: map[antwerp:51 basel:49 belfast:83 bratislava:45 copenhagen:60 dusseldorf:47 gothenburg:76 groningen:53 kiev:67 lisbon:93 ljubljana:60 madrid:72 maidstone:54 milan:53 munich:45 newcastle:60 nis:71 palermo:43 prague:38 pristina:73 rotterdam:62 roubaix:112 stockholm:65 stpetersburg:70 tallinn:69 thehague:53 venice:103 vladivostok:187 westpoort:52]
+2025/10/28 22:36:25 Latencies refreshed
+2025/10/28 22:36:25 Node istanbul: Latencies: map[antwerp:50 basel:49 belfast:82 bratislava:46 copenhagen:59 dusseldorf:46 gothenburg:77 groningen:53 kiev:67 lisbon:93 ljubljana:60 madrid:73 maidstone:54 milan:54 munich:45 newcastle:60 nis:70 palermo:43 prague:38 pristina:74 rotterdam:63 roubaix:110 stockholm:65 stpetersburg:70 tallinn:69 thehague:52 venice:102 vladivostok:185 westpoort:52]
+2025/10/28 22:36:35 Latencies refreshed
+2025/10/28 22:36:35 Node istanbul: Latencies: map[antwerp:51 basel:50 belfast:82 bratislava:45 copenhagen:60 dusseldorf:47 gothenburg:77 groningen:53 kiev:66 lisbon:93 ljubljana:59 madrid:72 maidstone:54 milan:52 munich:45 newcastle:61 nis:70 palermo:42 prague:39 pristina:74 rotterdam:60 roubaix:111 stockholm:63 stpetersburg:71 tallinn:69 thehague:53 venice:102 vladivostok:187 westpoort:52]
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/10/28 22:36:35 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.145:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.125:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.156:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.154:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.100:5000 (url) | palermo (node)
+		i5 -> 10.42.4.88:5000 (url) | pristina (node)
+		i6 -> 10.42.9.54:5000 (url) | roubaix (node)
+		i7 -> 10.42.2.125:5000 (url) | kiev (node)
+		i8 -> 10.42.10.66:5000 (url) | venice (node)
+		i9 -> 10.42.11.49:5000 (url) | newcastle (node)
+
+2025/10/28 22:36:35 Instance i2 in service iot-service has network latency 187, which exceeds max latency 80. Skipping.
+2025/10/28 22:36:35 Instance i3 in service iot-service has network latency 93, which exceeds max latency 80. Skipping.
+2025/10/28 22:36:35 Instance i6 in service iot-service has network latency 111, which exceeds max latency 80. Skipping.
+2025/10/28 22:36:35 Instance i8 in service iot-service has network latency 102, which exceeds max latency 80. Skipping.
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/10/28 22:36:35 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.145:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.125:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.156:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.154:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.100:5000 (url) | palermo (node)
+		i5 -> 10.42.4.88:5000 (url) | pristina (node)
+		i6 -> 10.42.9.54:5000 (url) | roubaix (node)
+		i7 -> 10.42.2.125:5000 (url) | kiev (node)
+		i8 -> 10.42.10.66:5000 (url) | venice (node)
+		i9 -> 10.42.11.49:5000 (url) | newcastle (node)
+
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/10/28 22:36:35 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.145:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.125:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.156:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.154:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.100:5000 (url) | palermo (node)
+		i5 -> 10.42.4.88:5000 (url) | pristina (node)
+		i6 -> 10.42.9.54:5000 (url) | roubaix (node)
+		i7 -> 10.42.2.125:5000 (url) | kiev (node)
+		i8 -> 10.42.10.66:5000 (url) | venice (node)
+		i9 -> 10.42.11.49:5000 (url) | newcastle (node)
+
+2025/10/28 22:36:35 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.145:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.125:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.156:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.154:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.100:5000 (url) | palermo (node)
+		i5 -> 10.42.4.88:5000 (url) | pristina (node)
+		i6 -> 10.42.9.54:5000 (url) | roubaix (node)
+		i7 -> 10.42.2.125:5000 (url) | kiev (node)
+		i8 -> 10.42.10.66:5000 (url) | venice (node)
+		i9 -> 10.42.11.49:5000 (url) | newcastle (node)
+
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/10/28 22:36:36 Instance i5 sent to cooldown due to repeated failures.
+2025/10/28 22:36:36 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:36:37 Instance i7 sent to cooldown due to repeated failures.
+2025/10/28 22:36:45 Latencies refreshed
+2025/10/28 22:36:45 Node istanbul: Latencies: map[antwerp:48 basel:48 belfast:81 bratislava:44 copenhagen:59 dusseldorf:44 gothenburg:74 groningen:53 kiev:66 lisbon:91 ljubljana:58 madrid:71 maidstone:51 milan:52 munich:44 newcastle:60 nis:69 palermo:40 prague:36 pristina:72 rotterdam:61 roubaix:110 stockholm:63 stpetersburg:69 tallinn:68 thehague:50 venice:101 vladivostok:185 westpoort:51]
+Aligning... will start at 22:36:50
+2025/10/28 22:36:55 Latencies refreshed
+2025/10/28 22:36:55 Node istanbul: Latencies: map[antwerp:48 basel:48 belfast:81 bratislava:44 copenhagen:59 dusseldorf:45 gothenburg:75 groningen:52 kiev:66 lisbon:91 ljubljana:58 madrid:71 maidstone:52 milan:52 munich:43 newcastle:60 nis:69 palermo:42 prague:36 pristina:73 rotterdam:61 roubaix:110 stockholm:64 stpetersburg:70 tallinn:67 thehague:51 venice:101 vladivostok:186 westpoort:51]
+2025/10/28 22:37:00 Step 1. No processing latencies for instance i2 in service iot-service
+2025/10/28 22:37:00 Step 1. No processing latencies for instance i3 in service iot-service
+2025/10/28 22:37:00 Step 1. No processing latencies for instance i6 in service iot-service
+2025/10/28 22:37:00 Step 1. No processing latencies for instance i8 in service iot-service
+2025/10/28 22:37:00 Best expected processing latency for service iot-service: 9.00
+2025/10/28 22:37:00 Step 1. Removed instance i5 from global QoS pool of service iot-service (latency bound)
+2025/10/28 22:37:00 Step 1. Updated global QoS pool for service iot-service:
+	{i1: 0.20, i10: 0.20, i4: 0.20, i7: 0.20, i9: 0.20}
+2025/10/28 22:37:00 Step 1. Latest QoS success rate for service iot-service: 0.857
+2025/10/28 22:37:00 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:37:01 Instance i7 sent to cooldown due to repeated failures.
+2025/10/28 22:37:05 Latencies refreshed
+2025/10/28 22:37:05 Node istanbul: Latencies: map[antwerp:49 basel:47 belfast:81 bratislava:43 copenhagen:60 dusseldorf:45 gothenburg:75 groningen:53 kiev:67 lisbon:91 ljubljana:59 madrid:71 maidstone:53 milan:52 munich:43 newcastle:60 nis:69 palermo:41 prague:37 pristina:72 rotterdam:60 roubaix:110 stockholm:64 stpetersburg:69 tallinn:67 thehague:52 venice:101 vladivostok:185 westpoort:50]
+2025/10/28 22:37:10 QoS probabilities: i1:0.000 i10:1.000 i4:0.974 i7:0.000 i9:0.634 
+2025/10/28 22:37:10 Exploit scores: i1:0.000 i10:0.110 i4:0.084 i7:0.000 i9:0.000 
+2025/10/28 22:37:10 Explore scores: i1:0.010 i10:0.000 i4:0.000 i7:0.010 i9:0.644 
+2025/10/28 22:37:10 Step 2. Updated global QoS pool for service iot-service:
+	{i1: 0.00, i10: 0.51, i4: 0.40, i7: 0.00, i9: 0.09}
+2025/10/28 22:37:10 Step 2. Latest QoS success rate for service iot-service: 0.856
+2025/10/28 22:37:15 Latencies refreshed
+2025/10/28 22:37:15 Node istanbul: Latencies: map[antwerp:48 basel:47 belfast:80 bratislava:44 copenhagen:59 dusseldorf:44 gothenburg:75 groningen:52 kiev:66 lisbon:91 ljubljana:58 madrid:71 maidstone:51 milan:51 munich:42 newcastle:60 nis:68 palermo:42 prague:36 pristina:72 rotterdam:61 roubaix:110 stockholm:63 stpetersburg:68 tallinn:67 thehague:51 venice:101 vladivostok:185 westpoort:50]
+2025/10/28 22:37:20 QoS probabilities: i1:0.065 i10:1.000 i4:0.977 i7:0.260 i9:0.616 
+2025/10/28 22:37:20 Exploit scores: i1:0.000 i10:0.110 i4:0.087 i7:0.000 i9:0.000 
+2025/10/28 22:37:20 Explore scores: i1:0.075 i10:0.000 i4:0.000 i7:0.270 i9:0.626 
+2025/10/28 22:37:20 Step 3. Updated global QoS pool for service iot-service:
+	{i1: 0.01, i10: 0.50, i4: 0.40, i7: 0.03, i9: 0.06}
+2025/10/28 22:37:20 Step 3. Latest QoS success rate for service iot-service: 0.875
+2025/10/28 22:37:20 Instance i9 sent to cooldown due to repeated failures.
+2025/10/28 22:37:25 Latencies refreshed
+2025/10/28 22:37:25 Node istanbul: Latencies: map[antwerp:49 basel:48 belfast:81 bratislava:44 copenhagen:58 dusseldorf:45 gothenburg:74 groningen:53 kiev:67 lisbon:90 ljubljana:59 madrid:70 maidstone:52 milan:52 munich:44 newcastle:60 nis:69 palermo:40 prague:37 pristina:72 rotterdam:61 roubaix:111 stockholm:64 stpetersburg:69 tallinn:69 thehague:50 venice:101 vladivostok:185 westpoort:51]
+2025/10/28 22:37:30 QoS probabilities: i1:0.120 i10:1.000 i4:0.980 i7:0.317 i9:0.000 
+2025/10/28 22:37:30 Exploit scores: i1:0.000 i10:0.110 i4:0.090 i7:0.000 i9:0.000 
+2025/10/28 22:37:30 Explore scores: i1:0.130 i10:0.000 i4:0.000 i7:0.327 i9:0.010 
+2025/10/28 22:37:30 Step 4. Updated global QoS pool for service iot-service:
+	{i1: 0.03, i10: 0.50, i4: 0.41, i7: 0.06, i9: 0.00}
+2025/10/28 22:37:30 Step 4. Latest QoS success rate for service iot-service: 0.893
+2025/10/28 22:37:30 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:37:31 Instance i7 sent to cooldown due to repeated failures.
+2025/10/28 22:37:35 Latencies refreshed
+2025/10/28 22:37:35 Node istanbul: Latencies: map[antwerp:50 basel:48 belfast:81 bratislava:45 copenhagen:60 dusseldorf:45 gothenburg:74 groningen:51 kiev:66 lisbon:91 ljubljana:58 madrid:71 maidstone:52 milan:52 munich:43 newcastle:61 nis:69 palermo:40 prague:37 pristina:72 rotterdam:61 roubaix:110 stockholm:64 stpetersburg:69 tallinn:66 thehague:50 venice:101 vladivostok:185 westpoort:50]
+2025/10/28 22:37:40 QoS probabilities: i1:0.000 i10:1.000 i4:0.984 i7:0.000 i9:0.626 
+2025/10/28 22:37:40 Exploit scores: i1:0.000 i10:0.110 i4:0.094 i7:0.000 i9:0.000 
+2025/10/28 22:37:40 Explore scores: i1:0.010 i10:0.000 i4:0.000 i7:0.010 i9:0.636 
+2025/10/28 22:37:40 Step 5. Updated global QoS pool for service iot-service:
+	{i1: 0.00, i10: 0.50, i4: 0.42, i7: 0.00, i9: 0.08}
+2025/10/28 22:37:40 Step 5. Latest QoS success rate for service iot-service: 0.919
+2025/10/28 22:37:45 Latencies refreshed
+2025/10/28 22:37:45 Node istanbul: Latencies: map[antwerp:49 basel:49 belfast:80 bratislava:44 copenhagen:60 dusseldorf:45 gothenburg:76 groningen:51 kiev:66 lisbon:91 ljubljana:57 madrid:71 maidstone:52 milan:52 munich:43 newcastle:60 nis:69 palermo:40 prague:39 pristina:71 rotterdam:61 roubaix:111 stockholm:64 stpetersburg:69 tallinn:68 thehague:51 venice:101 vladivostok:186 westpoort:51]
+2025/10/28 22:37:50 QoS probabilities: i1:0.158 i10:1.000 i4:0.986 i7:0.337 i9:0.601 
+2025/10/28 22:37:50 Exploit scores: i1:0.000 i10:0.110 i4:0.096 i7:0.000 i9:0.000 
+2025/10/28 22:37:50 Explore scores: i1:0.168 i10:0.000 i4:0.000 i7:0.347 i9:0.611 
+2025/10/28 22:37:50 Step 6. Updated global QoS pool for service iot-service:
+	{i1: 0.01, i10: 0.50, i4: 0.43, i7: 0.02, i9: 0.04}
+2025/10/28 22:37:50 Step 6. Latest QoS success rate for service iot-service: 0.930
+2025/10/28 22:37:54 Removed instance i10 from global QoS pool of service iot-service (instance removed)
+2025/10/28 22:37:54 Updated global QoS pool for service iot-service after removal:
+	{i1: 0.02, i4: 0.86, i7: 0.04, i9: 0.08}
+2025/10/28 22:37:55 Latencies refreshed
+2025/10/28 22:37:55 Node istanbul: Latencies: map[antwerp:49 basel:49 belfast:82 bratislava:45 copenhagen:59 dusseldorf:45 gothenburg:75 groningen:51 kiev:65 lisbon:91 ljubljana:57 madrid:70 maidstone:52 milan:52 munich:43 newcastle:60 nis:70 palermo:41 prague:37 pristina:71 rotterdam:60 roubaix:111 stockholm:64 stpetersburg:69 tallinn:67 thehague:51 venice:101 vladivostok:185 westpoort:51]
+2025/10/28 22:37:57 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:00 QoS probabilities: i1:0.000 i4:0.976 i7:0.354 i9:0.572 
+2025/10/28 22:38:00 Exploit scores: i1:0.000 i4:0.086 i7:0.000 i9:0.000 
+2025/10/28 22:38:00 Explore scores: i1:0.010 i4:0.000 i7:0.364 i9:0.582 
+2025/10/28 22:38:00 Step 7. Updated global QoS pool for service iot-service:
+	{i1: 0.00, i4: 0.94, i7: 0.02, i9: 0.04}
+2025/10/28 22:38:00 Step 7. Latest QoS success rate for service iot-service: 0.884
+2025/10/28 22:38:04 Instance i7 sent to cooldown due to repeated failures.
+2025/10/28 22:38:05 Latencies refreshed
+2025/10/28 22:38:05 Node istanbul: Latencies: map[antwerp:50 basel:48 belfast:80 bratislava:45 copenhagen:59 dusseldorf:44 gothenburg:76 groningen:52 kiev:66 lisbon:91 ljubljana:58 madrid:71 maidstone:52 milan:52 munich:44 newcastle:60 nis:70 palermo:41 prague:37 pristina:71 rotterdam:60 roubaix:110 stockholm:63 stpetersburg:68 tallinn:67 thehague:50 venice:101 vladivostok:185 westpoort:51]
+2025/10/28 22:38:06 Request to i4 timed out
+2025/10/28 22:38:06 Instance i4 sent to cooldown due to repeated failures.
+2025/10/28 22:38:06 Request to i4 timed out
+2025/10/28 22:38:06 Request to i4 timed out
+2025/10/28 22:38:06 Request to i4 timed out
+2025/10/28 22:38:06 Request to i4 timed out
+2025/10/28 22:38:06 Instance i9 sent to cooldown due to repeated failures.
+2025/10/28 22:38:06 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:06 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:07 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:07 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:07 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:07 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:07 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:07 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:07 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:07 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:08 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:08 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:08 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:08 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:08 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:08 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:08 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:08 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:09 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:09 Request to i1 timed out
+2025/10/28 22:38:10 QoS probabilities: i1:0.000 i4:0.000 i7:0.000 i9:0.000 
+2025/10/28 22:38:10 Exploit scores: i1:0.000 i4:0.000 i7:0.000 i9:0.000 
+2025/10/28 22:38:10 Explore scores: i1:0.010 i4:0.010 i7:0.010 i9:0.010 
+2025/10/28 22:38:10 Step 8. Updated global QoS pool for service iot-service:
+	{i1: 0.25, i4: 0.25, i7: 0.25, i9: 0.25}
+2025/10/28 22:38:10 Step 8. Latest QoS success rate for service iot-service: 0.822
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:10 Instance i9 sent to cooldown due to repeated failures.
+2025/10/28 22:38:10 Request to i4 timed out
+2025/10/28 22:38:10 Instance i4 sent to cooldown due to repeated failures.
+2025/10/28 22:38:10 Request to i4 timed out
+2025/10/28 22:38:10 Request to i4 timed out
+2025/10/28 22:38:10 Instance i7 sent to cooldown due to repeated failures.
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:10 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:10 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:11 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:11 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Request to i1 timed out
+2025/10/28 22:38:12 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:13 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:13 Request to i1 timed out
+2025/10/28 22:38:14 Request to i1 timed out
+2025/10/28 22:38:14 Request to i1 timed out
+2025/10/28 22:38:14 Request to i1 timed out
+2025/10/28 22:38:14 Request to i1 timed out
+2025/10/28 22:38:14 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:14 Request to i1 timed out
+2025/10/28 22:38:14 Request to i1 timed out
+2025/10/28 22:38:14 Request to i1 timed out
+2025/10/28 22:38:14 Request to i1 timed out
+2025/10/28 22:38:14 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:14 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:15 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:15 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:15 Latencies refreshed
+2025/10/28 22:38:15 Node istanbul: Latencies: map[antwerp:50 basel:48 belfast:81 bratislava:45 copenhagen:59 dusseldorf:45 gothenburg:76 groningen:52 kiev:66 lisbon:93 ljubljana:59 madrid:72 maidstone:53 milan:54 munich:44 newcastle:61 nis:69 palermo:41 prague:37 pristina:71 rotterdam:61 roubaix:111 stockholm:65 stpetersburg:69 tallinn:68 thehague:51 venice:102 vladivostok:186 westpoort:52]
+2025/10/28 22:38:15 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:15 Instance i1 sent to cooldown due to repeated failures.
+2025/10/28 22:38:20 QoS probabilities: i1:0.000 i4:0.000 i7:0.000 i9:0.000 
+2025/10/28 22:38:20 Exploit scores: i1:0.000 i4:0.000 i7:0.000 i9:0.000 
+2025/10/28 22:38:20 Explore scores: i1:0.010 i4:0.010 i7:0.010 i9:0.010 
+2025/10/28 22:38:20 Step 9. Updated global QoS pool for service iot-service:
+	{i1: 0.25, i4: 0.25, i7: 0.25, i9: 0.25}
+2025/10/28 22:38:20 Step 9. Latest QoS success rate for service iot-service: 0.699
+2025/10/28 22:38:25 Latencies refreshed
+2025/10/28 22:38:25 Node istanbul: Latencies: map[antwerp:50 basel:50 belfast:83 bratislava:45 copenhagen:60 dusseldorf:46 gothenburg:77 groningen:53 kiev:67 lisbon:93 ljubljana:60 madrid:72 maidstone:54 milan:53 munich:44 newcastle:61 nis:68 palermo:41 prague:39 pristina:74 rotterdam:63 roubaix:111 stockholm:66 stpetersburg:70 tallinn:70 thehague:53 venice:102 vladivostok:186 westpoort:52]
+2025/10/28 22:38:30 QoS probabilities: i1:0.099 i4:0.963 i7:0.205 i9:0.427 
+2025/10/28 22:38:30 Exploit scores: i1:0.000 i4:0.073 i7:0.000 i9:0.000 
+2025/10/28 22:38:30 Explore scores: i1:0.109 i4:0.000 i7:0.215 i9:0.437 
+2025/10/28 22:38:30 Step 10. Updated global QoS pool for service iot-service:
+	{i1: 0.01, i4: 0.90, i7: 0.03, i9: 0.06}
+2025/10/28 22:38:30 Step 10. Latest QoS success rate for service iot-service: 0.665
+2025/10/28 22:38:35 Latencies refreshed
+2025/10/28 22:38:35 Node istanbul: Latencies: map[antwerp:50 basel:50 belfast:83 bratislava:45 copenhagen:60 dusseldorf:47 gothenburg:76 groningen:53 kiev:68 lisbon:93 ljubljana:60 madrid:73 maidstone:53 milan:53 munich:45 newcastle:61 nis:70 palermo:42 prague:38 pristina:74 rotterdam:63 roubaix:111 stockholm:66 stpetersburg:70 tallinn:69 thehague:52 venice:102 vladivostok:186 westpoort:52]

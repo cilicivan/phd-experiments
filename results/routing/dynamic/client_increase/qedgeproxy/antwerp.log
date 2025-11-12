@@ -1,0 +1,121 @@
+2025/11/04 23:24:31 Error: network Error : dial tcp 10.42.6.23:1883: connect: connection refused
+2025/11/04 23:24:41 Successfully connected to the broker
+2025/11/04 23:24:41 Client connected
+2025/11/04 23:24:41 Starting proxy at port 9090
+2025/11/04 23:24:53 Latencies refreshed
+2025/11/04 23:24:53 Node antwerp: Latencies: map[basel:34 belfast:50 bratislava:59 copenhagen:71 dusseldorf:29 gothenburg:93 groningen:41 istanbul:102 kiev:76 lisbon:81 ljubljana:54 madrid:46 maidstone:30 milan:49 munich:41 newcastle:57 nis:50 palermo:59 prague:44 pristina:51 rotterdam:24 roubaix:68 stockholm:39 stpetersburg:52 tallinn:59 thehague:39 venice:55 vladivostok:174 westpoort:31]
+2025/11/04 23:25:02 Latencies refreshed
+2025/11/04 23:25:02 Node antwerp: Latencies: map[basel:22 belfast:18 bratislava:31 copenhagen:23 dusseldorf:16 gothenburg:61 groningen:13 istanbul:51 kiev:45 lisbon:50 ljubljana:39 madrid:33 maidstone:14 milan:33 munich:22 newcastle:23 nis:39 palermo:48 prague:32 pristina:41 rotterdam:16 roubaix:60 stockholm:29 stpetersburg:43 tallinn:51 thehague:15 venice:48 vladivostok:150 westpoort:14]
+2025/11/04 23:25:12 Latencies refreshed
+2025/11/04 23:25:12 Node antwerp: Latencies: map[basel:21 belfast:19 bratislava:30 copenhagen:23 dusseldorf:15 gothenburg:62 groningen:13 istanbul:51 kiev:46 lisbon:51 ljubljana:37 madrid:32 maidstone:11 milan:31 munich:23 newcastle:25 nis:41 palermo:48 prague:31 pristina:41 rotterdam:15 roubaix:61 stockholm:29 stpetersburg:44 tallinn:53 thehague:15 venice:48 vladivostok:150 westpoort:15]
+2025/11/04 23:25:22 Latencies refreshed
+2025/11/04 23:25:22 Node antwerp: Latencies: map[basel:23 belfast:20 bratislava:31 copenhagen:22 dusseldorf:15 gothenburg:62 groningen:12 istanbul:50 kiev:46 lisbon:50 ljubljana:39 madrid:34 maidstone:14 milan:32 munich:22 newcastle:24 nis:41 palermo:49 prague:32 pristina:40 rotterdam:15 roubaix:60 stockholm:29 stpetersburg:43 tallinn:51 thehague:15 venice:49 vladivostok:150 westpoort:12]
+2025/11/04 23:25:32 Latencies refreshed
+2025/11/04 23:25:32 Node antwerp: Latencies: map[basel:21 belfast:19 bratislava:31 copenhagen:23 dusseldorf:15 gothenburg:61 groningen:13 istanbul:51 kiev:46 lisbon:50 ljubljana:39 madrid:34 maidstone:14 milan:32 munich:21 newcastle:25 nis:41 palermo:48 prague:32 pristina:41 rotterdam:16 roubaix:60 stockholm:30 stpetersburg:42 tallinn:53 thehague:16 venice:48 vladivostok:150 westpoort:15]
+2025/11/04 23:25:44 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.189:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.169:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.200:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.198:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.144:5000 (url) | palermo (node)
+		i5 -> 10.42.4.132:5000 (url) | pristina (node)
+		i6 -> 10.42.9.98:5000 (url) | roubaix (node)
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+		i7 -> 10.42.2.169:5000 (url) | kiev (node)
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+		i8 -> 10.42.10.110:5000 (url) | venice (node)
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+		i9 -> 10.42.11.93:5000 (url) | newcastle (node)
+
+2025/11/04 23:25:44 Instance i2 in service iot-service has network latency 150, which exceeds max latency 80. Skipping.
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/11/04 23:25:44 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.189:5000 (url) | stpetersburg (node)
+		i10 -> 10.42.12.169:5000 (url) | istanbul (node)
+		i2 -> 10.42.1.200:5000 (url) | vladivostok (node)
+		i3 -> 10.42.7.198:5000 (url) | lisbon (node)
+		i4 -> 10.42.3.144:5000 (url) | palermo (node)
+		i5 -> 10.42.4.132:5000 (url) | pristina (node)
+		i6 -> 10.42.9.98:5000 (url) | roubaix (node)
+		i7 -> 10.42.2.169:5000 (url) | kiev (node)
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+		i8 -> 10.42.10.110:5000 (url) | venice (node)
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+		i9 -> 10.42.11.93:5000 (url) | newcastle (node)
+
+Aligning... will start at 23:26:00
+2025/11/04 23:26:10 Step 1. No processing latencies for instance i2 in service iot-service
+2025/11/04 23:26:10 Best expected processing latency for service iot-service: 8.00
+2025/11/04 23:26:10 Step 1. Updated global QoS pool for service iot-service:
+	{i1: 0.11, i10: 0.11, i3: 0.11, i4: 0.11, i5: 0.11, i6: 0.11, i7: 0.11, i8: 0.11, i9: 0.11}
+2025/11/04 23:26:10 Step 1. Latest QoS success rate for service iot-service: 0.973
+2025/11/04 23:26:20 QoS probabilities: i1:0.967 i10:0.936 i3:0.947 i4:0.940 i5:0.977 i6:0.777 i7:0.974 i8:0.953 i9:0.998 
+2025/11/04 23:26:20 Exploit scores: i1:0.077 i10:0.046 i3:0.057 i4:0.050 i5:0.087 i6:0.000 i7:0.084 i8:0.063 i9:0.108 
+2025/11/04 23:26:20 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.787 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:26:20 Step 2. Updated global QoS pool for service iot-service:
+	{i1: 0.12, i10: 0.07, i3: 0.09, i4: 0.08, i5: 0.14, i6: 0.09, i7: 0.13, i8: 0.10, i9: 0.17}
+2025/11/04 23:26:20 Step 2. Latest QoS success rate for service iot-service: 0.953
+2025/11/04 23:26:30 QoS probabilities: i1:0.968 i10:0.948 i3:0.957 i4:0.952 i5:0.983 i6:0.810 i7:0.952 i8:0.948 i9:0.999 
+2025/11/04 23:26:30 Exploit scores: i1:0.078 i10:0.058 i3:0.067 i4:0.062 i5:0.093 i6:0.000 i7:0.062 i8:0.058 i9:0.109 
+2025/11/04 23:26:30 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.820 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:26:30 Step 3. Updated global QoS pool for service iot-service:
+	{i1: 0.12, i10: 0.09, i3: 0.10, i4: 0.10, i5: 0.14, i6: 0.10, i7: 0.10, i8: 0.09, i9: 0.17}
+2025/11/04 23:26:30 Step 3. Latest QoS success rate for service iot-service: 0.957
+2025/11/04 23:26:40 QoS probabilities: i1:0.965 i10:0.946 i3:0.963 i4:0.959 i5:0.987 i6:0.813 i7:0.958 i8:0.945 i9:0.999 
+2025/11/04 23:26:40 Exploit scores: i1:0.075 i10:0.056 i3:0.073 i4:0.069 i5:0.097 i6:0.000 i7:0.068 i8:0.055 i9:0.109 
+2025/11/04 23:26:40 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.823 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:26:40 Step 4. Updated global QoS pool for service iot-service:
+	{i1: 0.11, i10: 0.09, i3: 0.11, i4: 0.10, i5: 0.15, i6: 0.09, i7: 0.10, i8: 0.08, i9: 0.16}
+2025/11/04 23:26:40 Step 4. Latest QoS success rate for service iot-service: 0.960
+2025/11/04 23:26:50 QoS probabilities: i1:0.974 i10:0.957 i3:0.974 i4:0.970 i5:0.993 i6:0.814 i7:0.968 i8:0.953 i9:0.994 
+2025/11/04 23:26:50 Exploit scores: i1:0.084 i10:0.067 i3:0.084 i4:0.080 i5:0.103 i6:0.000 i7:0.078 i8:0.063 i9:0.104 
+2025/11/04 23:26:50 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.824 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:26:50 Step 5. Updated global QoS pool for service iot-service:
+	{i1: 0.12, i10: 0.09, i3: 0.12, i4: 0.11, i5: 0.14, i6: 0.08, i7: 0.11, i8: 0.09, i9: 0.14}
+2025/11/04 23:26:50 Step 5. Latest QoS success rate for service iot-service: 0.968
+2025/11/04 23:27:00 QoS probabilities: i1:0.978 i10:0.963 i3:0.982 i4:0.965 i5:0.987 i6:0.795 i7:0.975 i8:0.937 i9:0.994 
+2025/11/04 23:27:00 Exploit scores: i1:0.088 i10:0.073 i3:0.092 i4:0.075 i5:0.097 i6:0.000 i7:0.085 i8:0.047 i9:0.104 
+2025/11/04 23:27:00 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.805 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:27:00 Step 6. Updated global QoS pool for service iot-service:
+	{i1: 0.12, i10: 0.10, i3: 0.13, i4: 0.11, i5: 0.14, i6: 0.07, i7: 0.12, i8: 0.07, i9: 0.15}
+2025/11/04 23:27:00 Step 6. Latest QoS success rate for service iot-service: 0.967
+2025/11/04 23:27:10 QoS probabilities: i1:0.967 i10:0.963 i3:0.984 i4:0.967 i5:0.977 i6:0.726 i7:0.976 i8:0.922 i9:0.995 
+2025/11/04 23:27:10 Exploit scores: i1:0.077 i10:0.073 i3:0.094 i4:0.077 i5:0.087 i6:0.000 i7:0.086 i8:0.032 i9:0.105 
+2025/11/04 23:27:10 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.736 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:27:10 Step 7. Updated global QoS pool for service iot-service:
+	{i1: 0.11, i10: 0.10, i3: 0.13, i4: 0.11, i5: 0.12, i6: 0.10, i7: 0.12, i8: 0.05, i9: 0.15}
+2025/11/04 23:27:10 Step 7. Latest QoS success rate for service iot-service: 0.959
+2025/11/04 23:27:20 QoS probabilities: i1:0.970 i10:0.975 i3:0.989 i4:0.965 i5:0.979 i6:0.799 i7:0.975 i8:0.936 i9:0.996 
+2025/11/04 23:27:20 Exploit scores: i1:0.080 i10:0.085 i3:0.099 i4:0.075 i5:0.089 i6:0.000 i7:0.085 i8:0.046 i9:0.106 
+2025/11/04 23:27:20 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.809 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:27:20 Step 8. Updated global QoS pool for service iot-service:
+	{i1: 0.11, i10: 0.12, i3: 0.13, i4: 0.10, i5: 0.12, i6: 0.10, i7: 0.11, i8: 0.06, i9: 0.14}
+2025/11/04 23:27:20 Step 8. Latest QoS success rate for service iot-service: 0.967
+2025/11/04 23:27:30 QoS probabilities: i1:0.974 i10:0.979 i3:0.984 i4:0.949 i5:0.980 i6:0.736 i7:0.993 i8:0.948 i9:0.996 
+2025/11/04 23:27:30 Exploit scores: i1:0.084 i10:0.089 i3:0.094 i4:0.059 i5:0.090 i6:0.000 i7:0.103 i8:0.058 i9:0.106 
+2025/11/04 23:27:30 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.746 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:27:30 Step 9. Updated global QoS pool for service iot-service:
+	{i1: 0.11, i10: 0.12, i3: 0.12, i4: 0.08, i5: 0.12, i6: 0.09, i7: 0.14, i8: 0.08, i9: 0.14}
+2025/11/04 23:27:30 Step 9. Latest QoS success rate for service iot-service: 0.963
+2025/11/04 23:27:40 QoS probabilities: i1:0.979 i10:0.984 i3:0.982 i4:0.945 i5:0.977 i6:0.716 i7:0.993 i8:0.953 i9:0.995 
+2025/11/04 23:27:40 Exploit scores: i1:0.089 i10:0.094 i3:0.092 i4:0.055 i5:0.087 i6:0.000 i7:0.103 i8:0.063 i9:0.105 
+2025/11/04 23:27:40 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i5:0.000 i6:0.726 i7:0.000 i8:0.000 i9:0.000 
+2025/11/04 23:27:40 Step 10. Updated global QoS pool for service iot-service:
+	{i1: 0.12, i10: 0.12, i3: 0.12, i4: 0.07, i5: 0.11, i6: 0.10, i7: 0.13, i8: 0.08, i9: 0.14}
+2025/11/04 23:27:40 Step 10. Latest QoS success rate for service iot-service: 0.962

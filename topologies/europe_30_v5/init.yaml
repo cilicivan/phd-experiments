@@ -1,0 +1,58 @@
+nodes:
+  - id: westpoort
+  - id: madrid
+  - id: kiev
+  - id: brussels
+  - id: bratislava
+  - id: dusseldorf
+  - id: gdansk
+  - id: geneva
+  - id: bristol
+  - id: nuremberg
+  - id: ankara
+  - id: newcastle
+  - id: prague
+  - id: lisbon
+  - id: barcelona
+  - id: istanbul
+  - id: frankfurt
+  - id: antwerp
+  - id: rome
+  - id: zagreb
+  - id: helsinki
+  - id: frosinone
+  - id: basel
+  - id: groningen
+  - id: palermo
+  - id: manchester
+  - id: gothenburg
+  - id: luxembourg
+  - id: paris
+  - id: athens
+
+services:
+  - name: iot-service
+    maxLatency: 80
+    containerImage: cilicivan96/pilotnet-server:quant-0.3
+    containerPort: 5000
+    instances:
+      - id: i1
+        hostNode: athens
+      - id: i2
+        hostNode: lisbon
+      - id: i3
+        hostNode: ankara
+      - id: i4
+        hostNode: gdansk
+      - id: i5
+        hostNode: palermo
+      - id: i6
+        hostNode: gothenburg
+      - id: i7
+        hostNode: manchester
+      - id: i8
+        hostNode: frosinone
+      - id: i9
+        hostNode: antwerp
+      - id: i10
+        hostNode: madrid

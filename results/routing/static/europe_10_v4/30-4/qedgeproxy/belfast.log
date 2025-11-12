@@ -1,0 +1,147 @@
+2025/10/03 14:27:54 Error: network Error : dial tcp 10.42.6.23:1883: connect: connection refused
+2025/10/03 14:28:04 Client connected
+2025/10/03 14:28:04 Successfully connected to the broker
+2025/10/03 14:28:04 Starting proxy at port 9090
+2025/10/03 14:28:15 Latencies refreshed
+2025/10/03 14:28:15 Node belfast: Latencies: map[amsterdam:22 bergen:9 bratislava:10 brno:16 bucharest:13 budapest:12 carlow:9 chisinau:10 copenhagen:9 dronten:12 edinburgh:13 falkenstein:10 gosport:12 graz:14 groningen:10 helsinki:23 istanbul:12 london:10 manchester:11 milan:11 munich:14 nis:12 paris:9 prague:13 pristina:10 roubaix:9 tbilisi:21 valletta:30 vienna:19]
+2025/10/03 14:28:25 Latencies refreshed
+2025/10/03 14:28:25 Node belfast: Latencies: map[amsterdam:1 bergen:1 bratislava:1 brno:1 bucharest:10 budapest:2 carlow:1 chisinau:3 copenhagen:5 dronten:0 edinburgh:0 falkenstein:4 gosport:0 graz:5 groningen:4 helsinki:3 istanbul:0 london:0 manchester:4 milan:0 munich:1 nis:3 paris:0 prague:3 pristina:0 roubaix:0 tbilisi:4 valletta:0 vienna:8]
+2025/10/03 14:28:36 Latencies refreshed
+2025/10/03 14:28:36 Node belfast: Latencies: map[amsterdam:12 bergen:48 bratislava:39 brno:35 bucharest:64 budapest:67 carlow:49 chisinau:67 copenhagen:31 dronten:20 edinburgh:25 falkenstein:37 gosport:20 graz:44 groningen:21 helsinki:51 istanbul:93 london:23 manchester:20 milan:36 munich:49 nis:56 paris:28 prague:50 pristina:56 roubaix:31 tbilisi:105 valletta:76 vienna:43]
+2025/10/03 14:28:45 Latencies refreshed
+2025/10/03 14:28:45 Node belfast: Latencies: map[amsterdam:8 bergen:42 bratislava:34 brno:24 bucharest:49 budapest:51 carlow:16 chisinau:52 copenhagen:21 dronten:10 edinburgh:13 falkenstein:24 gosport:7 graz:31 groningen:15 helsinki:34 istanbul:82 london:14 manchester:11 milan:27 munich:35 nis:41 paris:12 prague:34 pristina:42 roubaix:17 tbilisi:97 valletta:61 vienna:27]
+2025/10/03 14:28:55 Latencies refreshed
+2025/10/03 14:28:55 Node belfast: Latencies: map[amsterdam:7 bergen:45 bratislava:34 brno:23 bucharest:49 budapest:50 carlow:18 chisinau:53 copenhagen:20 dronten:11 edinburgh:14 falkenstein:24 gosport:7 graz:31 groningen:15 helsinki:34 istanbul:82 london:13 manchester:10 milan:25 munich:35 nis:41 paris:12 prague:35 pristina:41 roubaix:16 tbilisi:97 valletta:61 vienna:27]
+2025/10/03 14:29:05 Latencies refreshed
+2025/10/03 14:29:05 Node belfast: Latencies: map[amsterdam:8 bergen:43 bratislava:32 brno:24 bucharest:48 budapest:50 carlow:16 chisinau:53 copenhagen:20 dronten:9 edinburgh:12 falkenstein:23 gosport:5 graz:31 groningen:13 helsinki:33 istanbul:81 london:12 manchester:9 milan:25 munich:33 nis:41 paris:10 prague:32 pristina:41 roubaix:15 tbilisi:96 valletta:59 vienna:25]
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/10/03 14:29:06 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.80:5000 (url) | helsinki (node)
+		i10 -> 10.42.12.76:5000 (url) | groningen (node)
+		i2 -> 10.42.1.90:5000 (url) | tbilisi (node)
+		i3 -> 10.42.7.89:5000 (url) | roubaix (node)
+		i4 -> 10.42.3.29:5000 (url) | pristina (node)
+		i5 -> 10.42.4.22:5000 (url) | valletta (node)
+		i6 -> 10.42.9.250:5000 (url) | chisinau (node)
+		i7 -> 10.42.2.72:5000 (url) | carlow (node)
+		i8 -> 10.42.10.16:5000 (url) | milan (node)
+		i9 -> 10.42.11.251:5000 (url) | istanbul (node)
+
+2025/10/03 14:29:06 Instance i2 in service iot-service has network latency 96, which exceeds max latency 80. Skipping.
+2025/10/03 14:29:06 Instance i9 in service iot-service has network latency 81, which exceeds max latency 80. Skipping.
+2025/10/03 14:29:06 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.80:5000 (url) | helsinki (node)
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+		i10 -> 10.42.12.76:5000 (url) | groningen (node)
+		i2 -> 10.42.1.90:5000 (url) | tbilisi (node)
+		i3 -> 10.42.7.89:5000 (url) | roubaix (node)
+		i4 -> 10.42.3.29:5000 (url) | pristina (node)
+		i5 -> 10.42.4.22:5000 (url) | valletta (node)
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+		i6 -> 10.42.9.250:5000 (url) | chisinau (node)
+		i7 -> 10.42.2.72:5000 (url) | carlow (node)
+		i8 -> 10.42.10.16:5000 (url) | milan (node)
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+		i9 -> 10.42.11.251:5000 (url) | istanbul (node)
+
+2025/10/03 14:29:15 Latencies refreshed
+2025/10/03 14:29:15 Node belfast: Latencies: map[amsterdam:8 bergen:42 bratislava:31 brno:22 bucharest:48 budapest:48 carlow:15 chisinau:52 copenhagen:20 dronten:9 edinburgh:12 falkenstein:23 gosport:5 graz:30 groningen:14 helsinki:33 istanbul:80 london:12 manchester:8 milan:25 munich:33 nis:41 paris:11 prague:33 pristina:42 roubaix:17 tbilisi:95 valletta:60 vienna:27]
+Aligning... will start at 14:29:20
+2025/10/03 14:29:25 Latencies refreshed
+2025/10/03 14:29:25 Node belfast: Latencies: map[amsterdam:8 bergen:41 bratislava:32 brno:23 bucharest:47 budapest:50 carlow:17 chisinau:51 copenhagen:19 dronten:12 edinburgh:12 falkenstein:21 gosport:5 graz:31 groningen:13 helsinki:33 istanbul:81 london:13 manchester:10 milan:26 munich:33 nis:41 paris:10 prague:34 pristina:40 roubaix:15 tbilisi:95 valletta:60 vienna:27]
+2025/10/03 14:29:30 Step 1. No processing latencies for instance i2 in service iot-service
+2025/10/03 14:29:30 Step 1. No processing latencies for instance i9 in service iot-service
+2025/10/03 14:29:30 Step 1. Removed instance i5 from global QoS pool of service iot-service (latency bound)
+2025/10/03 14:29:30 Step 1. Updated global QoS pool for service iot-service:
+	{i1: 0.14, i10: 0.14, i3: 0.14, i4: 0.14, i6: 0.14, i7: 0.14, i8: 0.14}
+2025/10/03 14:29:30 Step 1. Latest QoS success rate for service iot-service: 0.925
+2025/10/03 14:29:35 Latencies refreshed
+2025/10/03 14:29:35 Node belfast: Latencies: map[amsterdam:7 bergen:41 bratislava:32 brno:23 bucharest:47 budapest:49 carlow:16 chisinau:51 copenhagen:19 dronten:9 edinburgh:12 falkenstein:21 gosport:5 graz:29 groningen:13 helsinki:32 istanbul:83 london:14 manchester:10 milan:25 munich:35 nis:42 paris:11 prague:34 pristina:40 roubaix:14 tbilisi:95 valletta:60 vienna:26]
+2025/10/03 14:29:40 QoS probabilities: i1:0.989 i10:0.982 i3:0.994 i4:0.903 i6:0.879 i7:1.000 i8:0.973 
+2025/10/03 14:29:40 Exploit scores: i1:0.099 i10:0.092 i3:0.104 i4:0.013 i6:0.000 i7:0.110 i8:0.083 
+2025/10/03 14:29:40 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.889 i7:0.000 i8:0.000 
+2025/10/03 14:29:40 Step 2. Updated global QoS pool for service iot-service:
+	{i1: 0.18, i10: 0.17, i3: 0.19, i4: 0.02, i6: 0.09, i7: 0.20, i8: 0.15}
+2025/10/03 14:29:40 Step 2. Latest QoS success rate for service iot-service: 0.932
+2025/10/03 14:29:45 Latencies refreshed
+2025/10/03 14:29:45 Node belfast: Latencies: map[amsterdam:8 bergen:41 bratislava:32 brno:23 bucharest:47 budapest:49 carlow:16 chisinau:50 copenhagen:19 dronten:9 edinburgh:11 falkenstein:22 gosport:6 graz:30 groningen:13 helsinki:34 istanbul:81 london:11 manchester:9 milan:25 munich:33 nis:41 paris:10 prague:34 pristina:40 roubaix:15 tbilisi:95 valletta:60 vienna:26]
+2025/10/03 14:29:50 QoS probabilities: i1:0.980 i10:0.983 i3:0.996 i4:0.907 i6:0.868 i7:0.996 i8:0.979 
+2025/10/03 14:29:50 Exploit scores: i1:0.090 i10:0.093 i3:0.106 i4:0.017 i6:0.000 i7:0.106 i8:0.089 
+2025/10/03 14:29:50 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.878 i7:0.000 i8:0.000 
+2025/10/03 14:29:50 Step 3. Updated global QoS pool for service iot-service:
+	{i1: 0.17, i10: 0.17, i3: 0.19, i4: 0.03, i6: 0.08, i7: 0.19, i8: 0.16}
+2025/10/03 14:29:50 Step 3. Latest QoS success rate for service iot-service: 0.940
+2025/10/03 14:29:55 Latencies refreshed
+2025/10/03 14:29:55 Node belfast: Latencies: map[amsterdam:8 bergen:42 bratislava:32 brno:23 bucharest:47 budapest:50 carlow:16 chisinau:51 copenhagen:21 dronten:11 edinburgh:12 falkenstein:21 gosport:5 graz:30 groningen:14 helsinki:35 istanbul:81 london:11 manchester:8 milan:27 munich:33 nis:39 paris:10 prague:33 pristina:40 roubaix:14 tbilisi:96 valletta:60 vienna:27]
+2025/10/03 14:30:00 QoS probabilities: i1:0.984 i10:0.987 i3:0.997 i4:0.911 i6:0.852 i7:0.997 i8:0.984 
+2025/10/03 14:30:00 Exploit scores: i1:0.094 i10:0.097 i3:0.107 i4:0.021 i6:0.000 i7:0.107 i8:0.094 
+2025/10/03 14:30:00 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.862 i7:0.000 i8:0.000 
+2025/10/03 14:30:00 Step 4. Updated global QoS pool for service iot-service:
+	{i1: 0.17, i10: 0.17, i3: 0.19, i4: 0.04, i6: 0.07, i7: 0.19, i8: 0.17}
+2025/10/03 14:30:00 Step 4. Latest QoS success rate for service iot-service: 0.947
+2025/10/03 14:30:05 Latencies refreshed
+2025/10/03 14:30:05 Node belfast: Latencies: map[amsterdam:8 bergen:41 bratislava:31 brno:22 bucharest:47 budapest:48 carlow:16 chisinau:50 copenhagen:19 dronten:9 edinburgh:12 falkenstein:23 gosport:5 graz:31 groningen:12 helsinki:33 istanbul:81 london:12 manchester:9 milan:26 munich:32 nis:40 paris:10 prague:33 pristina:39 roubaix:15 tbilisi:96 valletta:59 vienna:27]
+2025/10/03 14:30:10 QoS probabilities: i1:0.985 i10:0.989 i3:0.997 i4:0.918 i6:0.852 i7:0.997 i8:0.990 
+2025/10/03 14:30:10 Exploit scores: i1:0.095 i10:0.099 i3:0.107 i4:0.028 i6:0.000 i7:0.107 i8:0.100 
+2025/10/03 14:30:10 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.862 i7:0.000 i8:0.000 
+2025/10/03 14:30:10 Step 5. Updated global QoS pool for service iot-service:
+	{i1: 0.17, i10: 0.17, i3: 0.19, i4: 0.05, i6: 0.06, i7: 0.19, i8: 0.17}
+2025/10/03 14:30:10 Step 5. Latest QoS success rate for service iot-service: 0.956
+2025/10/03 14:30:15 Latencies refreshed
+2025/10/03 14:30:15 Node belfast: Latencies: map[amsterdam:9 bergen:42 bratislava:32 brno:24 bucharest:47 budapest:49 carlow:16 chisinau:52 copenhagen:18 dronten:10 edinburgh:11 falkenstein:23 gosport:5 graz:31 groningen:12 helsinki:33 istanbul:80 london:12 manchester:9 milan:24 munich:33 nis:40 paris:11 prague:33 pristina:40 roubaix:15 tbilisi:94 valletta:59 vienna:26]
+2025/10/03 14:30:20 QoS probabilities: i1:0.977 i10:0.989 i3:0.998 i4:0.912 i6:0.812 i7:0.998 i8:0.992 
+2025/10/03 14:30:20 Exploit scores: i1:0.087 i10:0.099 i3:0.108 i4:0.022 i6:0.000 i7:0.108 i8:0.102 
+2025/10/03 14:30:20 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.822 i7:0.000 i8:0.000 
+2025/10/03 14:30:20 Step 6. Updated global QoS pool for service iot-service:
+	{i1: 0.16, i10: 0.18, i3: 0.19, i4: 0.04, i6: 0.05, i7: 0.19, i8: 0.18}
+2025/10/03 14:30:20 Step 6. Latest QoS success rate for service iot-service: 0.960
+2025/10/03 14:30:25 Latencies refreshed
+2025/10/03 14:30:25 Node belfast: Latencies: map[amsterdam:7 bergen:41 bratislava:31 brno:23 bucharest:47 budapest:48 carlow:16 chisinau:51 copenhagen:19 dronten:11 edinburgh:12 falkenstein:22 gosport:5 graz:30 groningen:13 helsinki:35 istanbul:80 london:12 manchester:8 milan:27 munich:32 nis:40 paris:12 prague:33 pristina:40 roubaix:15 tbilisi:95 valletta:60 vienna:26]
+2025/10/03 14:30:30 QoS probabilities: i1:0.972 i10:0.990 i3:1.000 i4:0.904 i6:0.785 i7:0.998 i8:0.994 
+2025/10/03 14:30:30 Exploit scores: i1:0.082 i10:0.100 i3:0.110 i4:0.014 i6:0.000 i7:0.108 i8:0.104 
+2025/10/03 14:30:30 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.795 i7:0.000 i8:0.000 
+2025/10/03 14:30:30 Step 7. Updated global QoS pool for service iot-service:
+	{i1: 0.15, i10: 0.19, i3: 0.20, i4: 0.03, i6: 0.04, i7: 0.20, i8: 0.19}
+2025/10/03 14:30:30 Step 7. Latest QoS success rate for service iot-service: 0.953
+2025/10/03 14:30:35 Latencies refreshed
+2025/10/03 14:30:35 Node belfast: Latencies: map[amsterdam:11 bergen:43 bratislava:32 brno:22 bucharest:48 budapest:49 carlow:16 chisinau:51 copenhagen:18 dronten:10 edinburgh:12 falkenstein:21 gosport:5 graz:30 groningen:13 helsinki:33 istanbul:81 london:12 manchester:9 milan:25 munich:34 nis:41 paris:12 prague:33 pristina:39 roubaix:15 tbilisi:95 valletta:59 vienna:26]
+2025/10/03 14:30:40 QoS probabilities: i1:0.971 i10:0.998 i3:1.000 i4:0.917 i6:0.753 i7:0.998 i8:0.997 
+2025/10/03 14:30:40 Exploit scores: i1:0.081 i10:0.108 i3:0.110 i4:0.027 i6:0.000 i7:0.108 i8:0.107 
+2025/10/03 14:30:40 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.763 i7:0.000 i8:0.000 
+2025/10/03 14:30:40 Step 8. Updated global QoS pool for service iot-service:
+	{i1: 0.13, i10: 0.18, i3: 0.18, i4: 0.05, i6: 0.10, i7: 0.18, i8: 0.18}
+2025/10/03 14:30:40 Step 8. Latest QoS success rate for service iot-service: 0.958
+2025/10/03 14:30:45 Latencies refreshed
+2025/10/03 14:30:45 Node belfast: Latencies: map[amsterdam:9 bergen:42 bratislava:34 brno:24 bucharest:49 budapest:50 carlow:16 chisinau:51 copenhagen:20 dronten:10 edinburgh:13 falkenstein:23 gosport:6 graz:31 groningen:14 helsinki:35 istanbul:83 london:12 manchester:11 milan:26 munich:35 nis:42 paris:12 prague:34 pristina:42 roubaix:15 tbilisi:97 valletta:61 vienna:27]
+2025/10/03 14:30:50 QoS probabilities: i1:0.976 i10:1.000 i3:1.000 i4:0.928 i6:0.774 i7:1.000 i8:0.994 
+2025/10/03 14:30:50 Exploit scores: i1:0.086 i10:0.110 i3:0.110 i4:0.038 i6:0.000 i7:0.110 i8:0.104 
+2025/10/03 14:30:50 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.784 i7:0.000 i8:0.000 
+2025/10/03 14:30:50 Step 9. Updated global QoS pool for service iot-service:
+	{i1: 0.14, i10: 0.18, i3: 0.18, i4: 0.06, i6: 0.09, i7: 0.18, i8: 0.17}
+2025/10/03 14:30:50 Step 9. Latest QoS success rate for service iot-service: 0.960
+2025/10/03 14:30:55 Latencies refreshed
+2025/10/03 14:30:55 Node belfast: Latencies: map[amsterdam:9 bergen:41 bratislava:32 brno:24 bucharest:49 budapest:51 carlow:18 chisinau:53 copenhagen:21 dronten:10 edinburgh:13 falkenstein:24 gosport:7 graz:32 groningen:13 helsinki:35 istanbul:82 london:13 manchester:10 milan:27 munich:35 nis:42 paris:12 prague:34 pristina:41 roubaix:17 tbilisi:97 valletta:61 vienna:28]
+2025/10/03 14:31:00 QoS probabilities: i1:0.970 i10:1.000 i3:1.000 i4:0.921 i6:0.783 i7:1.000 i8:0.993 
+2025/10/03 14:31:00 Exploit scores: i1:0.080 i10:0.110 i3:0.110 i4:0.031 i6:0.000 i7:0.110 i8:0.103 
+2025/10/03 14:31:00 Explore scores: i1:0.000 i10:0.000 i3:0.000 i4:0.000 i6:0.793 i7:0.000 i8:0.000 
+2025/10/03 14:31:00 Step 10. Updated global QoS pool for service iot-service:
+	{i1: 0.14, i10: 0.19, i3: 0.19, i4: 0.05, i6: 0.08, i7: 0.19, i8: 0.17}
+2025/10/03 14:31:00 Step 10. Latest QoS success rate for service iot-service: 0.956

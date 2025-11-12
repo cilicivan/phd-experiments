@@ -1,0 +1,83 @@
+2025/11/04 00:08:25 Error: network Error : dial tcp 10.42.6.23:1883: connect: connection refused
+2025/11/04 00:08:35 Client connected
+2025/11/04 00:08:35 Successfully connected to the broker
+2025/11/04 00:08:35 Starting proxy at port 9090
+2025/11/04 00:08:45 Latencies refreshed
+2025/11/04 00:08:45 Node belfast: Latencies: map[bern:19 brno:9 bucharest:9 bursa:10 cardiff:9 carlow:13 chisinau:9 coventry:10 dusseldorf:9 frankfurt:11 gdansk:14 hamburg:18 helsinki:9 karaganda:9 liege:11 ljubljana:17 london:11 lugano:13 milan:11 newcastle:10 nuremberg:10 prague:9 pristina:9 reykjavik:9 siauliai:10 valencia:9 westpoort:17 zagreb:10 zurich:14]
+2025/11/04 00:08:55 Latencies refreshed
+2025/11/04 00:08:55 Node belfast: Latencies: map[bern:0 brno:1 bucharest:1 bursa:1 cardiff:0 carlow:0 chisinau:0 coventry:0 dusseldorf:0 frankfurt:0 gdansk:2 hamburg:8 helsinki:0 karaganda:0 liege:0 ljubljana:1 london:1 lugano:1 milan:0 newcastle:1 nuremberg:1 prague:0 pristina:1 reykjavik:1 siauliai:1 valencia:1 westpoort:1 zagreb:0 zurich:0]
+2025/11/04 00:09:06 Latencies refreshed
+2025/11/04 00:09:06 Node belfast: Latencies: map[bern:27 brno:27 bucharest:57 bursa:87 cardiff:22 carlow:27 chisinau:58 coventry:20 dusseldorf:19 frankfurt:28 gdansk:45 hamburg:66 helsinki:50 karaganda:112 liege:28 ljubljana:51 london:28 lugano:51 milan:42 newcastle:28 nuremberg:28 prague:50 pristina:56 reykjavik:74 siauliai:60 valencia:55 westpoort:19 zagreb:43 zurich:31]
+2025/11/04 00:09:16 Latencies refreshed
+2025/11/04 00:09:16 Node belfast: Latencies: map[bern:23 brno:24 bucharest:48 bursa:72 cardiff:8 carlow:18 chisinau:53 coventry:13 dusseldorf:13 frankfurt:21 gdansk:37 hamburg:51 helsinki:35 karaganda:94 liege:12 ljubljana:34 london:13 lugano:34 milan:27 newcastle:13 nuremberg:21 prague:35 pristina:41 reykjavik:58 siauliai:43 valencia:39 westpoort:9 zagreb:35 zurich:22]
+2025/11/04 00:09:26 Latencies refreshed
+2025/11/04 00:09:26 Node belfast: Latencies: map[bern:24 brno:23 bucharest:48 bursa:73 cardiff:9 carlow:18 chisinau:53 coventry:13 dusseldorf:13 frankfurt:20 gdansk:37 hamburg:51 helsinki:34 karaganda:95 liege:13 ljubljana:35 london:13 lugano:34 milan:27 newcastle:13 nuremberg:20 prague:35 pristina:42 reykjavik:58 siauliai:43 valencia:39 westpoort:9 zagreb:34 zurich:22]
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/11/04 00:09:38 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.182:5000 (url) | london (node)
+		i10 -> 10.42.12.162:5000 (url) | zagreb (node)
+		i2 -> 10.42.1.193:5000 (url) | karaganda (node)
+		i3 -> 10.42.7.191:5000 (url) | bursa (node)
+		i4 -> 10.42.3.137:5000 (url) | pristina (node)
+		i5 -> 10.42.4.125:5000 (url) | chisinau (node)
+		i6 -> 10.42.9.91:5000 (url) | valencia (node)
+		i7 -> 10.42.2.162:5000 (url) | siauliai (node)
+		i8 -> 10.42.10.103:5000 (url) | reykjavik (node)
+		i9 -> 10.42.11.86:5000 (url) | hamburg (node)
+
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/11/04 00:09:38 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.182:5000 (url) | london (node)
+		i10 -> 10.42.12.162:5000 (url) | zagreb (node)
+		i2 -> 10.42.1.193:5000 (url) | karaganda (node)
+		i3 -> 10.42.7.191:5000 (url) | bursa (node)
+		i4 -> 10.42.3.137:5000 (url) | pristina (node)
+		i5 -> 10.42.4.125:5000 (url) | chisinau (node)
+		i6 -> 10.42.9.91:5000 (url) | valencia (node)
+		i7 -> 10.42.2.162:5000 (url) | siauliai (node)
+		i8 -> 10.42.10.103:5000 (url) | reykjavik (node)
+		i9 -> 10.42.11.86:5000 (url) | hamburg (node)
+
+Pod: i1 | Namespace: simulator | Node: fl-k3s-ga
+Pod: i10 | Namespace: simulator | Node: fl-k3s-node-7
+Pod: i2 | Namespace: simulator | Node: fl-k3s-la-1
+Pod: i3 | Namespace: simulator | Node: fl-k3s-la-2
+Pod: i4 | Namespace: simulator | Node: fl-k3s-node-1
+Pod: i5 | Namespace: simulator | Node: fl-k3s-node-2
+Pod: i6 | Namespace: simulator | Node: fl-k3s-node-3
+Pod: i7 | Namespace: simulator | Node: fl-k3s-node-4
+Pod: i8 | Namespace: simulator | Node: fl-k3s-node-5
+Pod: i9 | Namespace: simulator | Node: fl-k3s-node-6
+2025/11/04 00:09:38 Services:
+	iot-service -> 80 (max latency)
+		i1 -> 10.42.15.182:5000 (url) | london (node)
+		i10 -> 10.42.12.162:5000 (url) | zagreb (node)
+		i2 -> 10.42.1.193:5000 (url) | karaganda (node)
+		i3 -> 10.42.7.191:5000 (url) | bursa (node)
+		i4 -> 10.42.3.137:5000 (url) | pristina (node)
+		i5 -> 10.42.4.125:5000 (url) | chisinau (node)
+		i6 -> 10.42.9.91:5000 (url) | valencia (node)
+		i7 -> 10.42.2.162:5000 (url) | siauliai (node)
+		i8 -> 10.42.10.103:5000 (url) | reykjavik (node)
+		i9 -> 10.42.11.86:5000 (url) | hamburg (node)
+
